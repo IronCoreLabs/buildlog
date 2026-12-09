@@ -3331,5 +3331,11 @@
     "version": "2.10.3-amd64",
     "container_hash": "afe6eb22adf4df922c90093cb22cf6e4c2cd6415ed61effe2c6eef05ab840b63",
     "git_hash": "9d21afed24306125eecc26f4f530e186e04c9bd7"
+  },
+  {
+    "date": "2026-12-09",
+    "version": "2.10.4-amd64",
+    "container_hash": "19550180922b11148eeb3fc78e2f92d5b0f8e2a1072205eb4d08a86e11cf75a3",
+    "git_hash": "82b5157efc14bbfc2d9bc048861ce18b887780c3"
   }
 ]
