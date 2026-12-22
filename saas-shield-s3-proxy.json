@@ -6761,5 +6761,11 @@
     "version": "1.11.0-arm64",
     "container_hash": "bf91a86f8b3a57a0b015bfbc13253b823eff899828eddc5ef97fd7db1ce3b98a",
     "git_hash": "f663fc559d768132a8505f2d385ade3d26bc6697"
+  },
+  {
+    "date": "2026-12-22",
+    "version": "1.9.0-amd64",
+    "container_hash": "4881965aa9faf97d79bffdaa94f6df0248e4f7163c93f72e030b6e220bf96264",
+    "git_hash": "627e45f5564b3340abd3c82e89a57034ad9b7e73"
   }
 ]
